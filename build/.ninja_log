@@ -1,0 +1,11 @@
+# ninja log v5
+1	261	1785999954922589721	CacheSimulator_autogen/timestamp	62b220a0beac40d9
+1	261	1785999954922589721	CacheSimulator_autogen/mocs_compilation.cpp	62b220a0beac40d9
+1	261	1785999954922589721	/home/cl4/Downloads/CacheSimulator/build/CacheSimulator_autogen/timestamp	62b220a0beac40d9
+1	261	1785999954922589721	/home/cl4/Downloads/CacheSimulator/build/CacheSimulator_autogen/mocs_compilation.cpp	62b220a0beac40d9
+262	692	1785999955359587451	CMakeFiles/CacheSimulator.dir/cache.cpp.o	acb4000f712239e4
+262	1289	1785999955956584351	CMakeFiles/CacheSimulator.dir/traceparser.cpp.o	672b6dd1b33574c2
+261	1365	1785999956032583956	CMakeFiles/CacheSimulator.dir/CacheSimulator_autogen/mocs_compilation.cpp.o	4a3896c883cdb0eb
+262	1397	1785999956064583790	CMakeFiles/CacheSimulator.dir/main.cpp.o	d49b9100efdfb64a
+262	2097	1785999956764580155	CMakeFiles/CacheSimulator.dir/mainwindow.cpp.o	fcc01b779022a4a5
+2098	2406	1785999957069578571	CacheSimulator	8730a34e00a44fc3
